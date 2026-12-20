@@ -1,14 +1,16 @@
 {
   "name": "kado-perpisahan",
-  "homepage": "https://github.com/mannnn18/Farewall-Web",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://mannnn18.github.io/Farewall-Web",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.4",

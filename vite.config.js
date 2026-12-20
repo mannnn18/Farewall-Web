@@ -4,5 +4,5 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/kado-perpisahan/', // Harus sama persis dengan nama repository GitHub nanti
+  base: '/Farewall-Web/', // Harus sama persis dengan nama repository GitHub nanti
 })
