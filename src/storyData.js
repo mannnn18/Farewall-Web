@@ -102,6 +102,18 @@ export const FILM_PHOTOS = [
     caption: '🔥.',
     image: `${import.meta.env.BASE_URL}photos/foto6.jpeg`,
   },
+  {
+    id: 7,
+    date: 'REEL 07 • BSD',
+    caption: 'Strike Bowling!!',
+    image: `${import.meta.env.BASE_URL}photos/foto7.jpeg`,
+  },
+  {
+    id: 8,
+    date: 'REEL 08 • Bonus',
+    caption: '🤣',
+    image: `${import.meta.env.BASE_URL}photos/foto7.jpeg`,
+  },
 ];
 
 // SCENE 7: Ucapan Khusus per Kelompok
