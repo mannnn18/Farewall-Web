@@ -112,7 +112,7 @@ export const FILM_PHOTOS = [
     id: 8,
     date: 'REEL 08 • Bonus',
     caption: '🤣',
-    image: `${import.meta.env.BASE_URL}photos/foto7.jpeg`,
+    image: `${import.meta.env.BASE_URL}photos/foto8.jpeg`,
   },
 ];
 
