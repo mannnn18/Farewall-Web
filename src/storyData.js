@@ -96,6 +96,12 @@ export const FILM_PHOTOS = [
     caption: 'Keliling Stand.',
     image: `${import.meta.env.BASE_URL}photos/foto5.jpeg`,
   },
+  {
+    id: 6,
+    date: 'REEL 06 • Gancit',
+    caption: '🔥.',
+    image: `${import.meta.env.BASE_URL}photos/foto6.jpeg`,
+  },
 ];
 
 // SCENE 7: Ucapan Khusus per Kelompok
