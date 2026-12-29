@@ -121,7 +121,7 @@ export const SHOUTOUTS = [
   {
     id: 'mentor',
     tab: 'Pembimbing',
-    recipient: 'Untuk Bu Farah & Bu Kenta',
+    recipient: 'Untuk Bu Farah & Bu Kenta & Bu Eci',
     role: 'Mentor & Pengarah Utama',
     message:
       'Terima kasih banyak bu, sudah memberi kepercayaan, arahan yang jelas, dan kesabaran luar biasa selama membimbing saya dari awal sampai akhir magang.',
