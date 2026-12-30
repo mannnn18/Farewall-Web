@@ -116,7 +116,7 @@ export const FILM_PHOTOS = [
   },
   {
     id: 9,
-    date: 'REEL 09 • Bonus',
+    date: 'REEL 09 • Peri Kecil Ayah',
     caption: '🤣',
     image: `${import.meta.env.BASE_URL}photos/foto8.jpeg`,
   },
